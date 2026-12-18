@@ -1,6 +1,6 @@
 
 # Ankit Sinjali - Personal Portfolio
-
+![Portfolio Preview](portfolio-preview.png)
 Welcome to my personal portfolio website!
 
 I am Ankit Sinjali, a B.Sc. CSIT student and an aspiring AI-Powered Java Full Stack Developer.
